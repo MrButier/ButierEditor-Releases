@@ -1,5 +1,8 @@
 # Butier Editor downloads
 
-[Get the latest Windows update](https://github.com/MrButier/ButierEditor-Releases/releases/latest).
+## Downloads
 
-The ZIP updates an existing Butier Editor installation. Close the editor and extract the ZIP into the editor folder. Keep the `data/` folder with your settings and game data.
+- For a new installation, [download Windows Setup](https://github.com/MrButier/ButierEditor-Releases/releases/latest/download/ButierEditor-win-x64-setup.exe).
+- For an existing installation, click **Update** in the editor or [download the update ZIP](https://github.com/MrButier/ButierEditor-Releases/releases/latest/download/ButierEditor-win-x64-update.zip).
+
+To apply the ZIP manually, close the editor and extract it into the editor folder. Keep the `data/` folder with your settings and game data.
